@@ -15,7 +15,7 @@ public/assets/
   marine-life/  underwater shots
   gallery/      extra gallery photos
   videos/       MP4 files
-  og/           og-default.jpg (1200×630 social preview)
+  og/           og-home-hero.jpg (1200×630 social preview; give a replacement a new file name so Facebook fetches it)
 ```
 
 ## Replace a photo
