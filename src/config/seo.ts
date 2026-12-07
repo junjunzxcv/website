@@ -33,7 +33,7 @@ export const seo = {
   },
 } as const;
 
-export const defaultOgImage = "/assets/og/og-default.jpg";
+export const defaultOgImage = "/assets/og/og-home-hero.jpg";
 
 /** Square logo used for Google's logo and site icon (PNG, 512x512). */
 export const logoImage = "/assets/icons/logo-512.png";
